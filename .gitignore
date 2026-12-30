@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# IDEs
+.idea/
+
+# Operating System
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
